@@ -61,55 +61,6 @@ A modern, scalable full-stack web application built with **React**, **Express**,
 - **CORS** - Cross-origin resource sharing
 
 
-## 📁 Project Structure
-
-```
-fullstack-auth-app/
-├── backend/
-│   ├── models/
-│   │   ├── User.js
-│   │   └── Task.js
-│   ├── routes/
-│   │   ├── auth.js
-│   │   ├── user.js
-│   │   └── tasks.js
-│   ├── middleware/
-│   │   ├── auth.js
-│   │   └── validation.js
-│   ├── server.js
-│   ├── package.json
-│   └── .env.example
-│
-├── frontend/
-│   ├── src/
-│   │   ├── components/
-│   │   │   ├── Navbar.jsx
-│   │   │   ├── ProtectedRoute.jsx
-│   │   │   └── TaskModal.jsx
-│   │   ├── context/
-│   │   │   └── AuthContext.jsx
-│   │   ├── pages/
-│   │   │   ├── Login.jsx
-│   │   │   ├── Register.jsx
-│   │   │   ├── Dashboard.jsx
-│   │   │   ├── Profile.jsx
-│   │   │   └── NotFound.jsx
-│   │   ├── utils/
-│   │   │   └── api.js
-│   │   ├── App.jsx
-│   │   ├── main.jsx
-│   │   └── index.css
-│   ├── public/
-│   ├── index.html
-│   ├── package.json
-│   ├── vite.config.js
-│   ├── tailwind.config.js
-│   └── .env.example
-│
-├── README.md
-└── POSTMAN_COLLECTION.json
-```
-
 ## 📋 Prerequisites
 
 Before you begin, ensure you have the following installed:
@@ -124,8 +75,8 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/fullstack-auth-app.git
-cd fullstack-auth-app
+git clone https://github.com/AHSAINI0405/TaskFlow.git
+cd TaskFlow
 ```
 
 ### 2. Backend Setup
@@ -135,9 +86,6 @@ cd backend
 
 # Install dependencies
 npm install
-
-# Create .env file from example
-cp .env.example .env
 
 # Edit .env file with your configurations
 # IMPORTANT: Change JWT_SECRET to a secure random string
@@ -321,16 +269,6 @@ DELETE /api/tasks/:id
 Authorization: Bearer <token>
 ```
 
-#### Toggle Task Status
-```
-PATCH /api/tasks/:id/toggle
-Authorization: Bearer <token>
-```
-
-### Postman Collection
-
-Import `POSTMAN_COLLECTION.json` into Postman for easy API testing.
-
 ## 🔒 Security Features
 
 ### Implemented Security Measures
@@ -385,70 +323,3 @@ The application is designed with scalability in mind:
    - RESTful API conventions
    - Pagination for large datasets
    - Filtering and search capabilities
-
-### Production Scaling Recommendations
-
-1. **Backend Scaling**
-   - **Load Balancing**: Use Nginx or AWS ALB to distribute traffic
-   - **Horizontal Scaling**: Deploy multiple Node.js instances
-   - **Caching**: Implement Redis for session storage and caching
-   - **CDN**: Use CloudFlare or AWS CloudFront for static assets
-
-2. **Database Scaling**
-   - **MongoDB Atlas**: Managed scaling and backups
-   - **Replication**: Set up replica sets for high availability
-   - **Sharding**: Implement sharding for large datasets
-   - **Connection Pooling**: Optimize database connections
-
-3. **Frontend Scaling**
-   - **Code Splitting**: Implement lazy loading for routes
-   - **Bundle Optimization**: Minimize JavaScript bundles
-   - **Static Hosting**: Deploy to Vercel, Netlify, or AWS S3
-   - **Service Workers**: Implement PWA for offline support
-
-4. **Monitoring & Performance**
-   - **Application Monitoring**: Use New Relic, DataDog, or PM2
-   - **Error Tracking**: Implement Sentry for error reporting
-   - **Analytics**: Add Google Analytics or Mixpanel
-   - **Performance Metrics**: Monitor API response times
-
-5. **DevOps**
-   - **CI/CD Pipeline**: GitHub Actions, Jenkins, or CircleCI
-   - **Containerization**: Docker for consistent deployments
-   - **Orchestration**: Kubernetes for managing containers
-   - **Environment Management**: Separate dev, staging, production
-
-6. **Security Enhancements**
-   - **HTTPS**: SSL/TLS certificates (Let's Encrypt)
-   - **API Gateway**: AWS API Gateway for additional security
-   - **WAF**: Web Application Firewall for DDoS protection
-   - **Secrets Management**: AWS Secrets Manager or HashiCorp Vault
-
-### Microservices Architecture (Future)
-
-For large-scale applications, consider:
-- Separate authentication service
-- Task management service
-- Notification service
-- File upload service
-- API Gateway for service orchestration
-
-## 🤝 Contributing
-
-This project was created as an assignment. For questions or issues:
-
-1. Check existing documentation
-2. Review code comments
-3. Test locally before reporting issues
-
-## 📄 License
-
-This project is created for educational purposes as part of a Frontend Developer Internship assignment.
-
-## 👨‍💻 Author
-
-Created as part of PrimeTrade.ai Frontend Developer Internship Assignment
-
----
-
-**Note**: This is a demonstration project for a job application. All best practices for security, scalability, and code quality have been implemented to showcase professional development standards.
